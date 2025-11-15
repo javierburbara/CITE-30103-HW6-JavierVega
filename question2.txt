@@ -1,0 +1,30 @@
+QUESTION 2 — PROGRAM DEVELOPMENT STEPS
+
+From source code to execution, a C program goes through these five stages as taught in lecture:
+
+1. PREPROCESSING
+   - The preprocessor handles all lines beginning with # such as:
+       #include <stdio.h>
+       #define PI 3.1416
+   - It inserts header files, expands macros, and removes comments.
+   - Possible error: #include filename typed incorrectly causes a preprocessor “file not found” error.
+
+2. COMPILATION
+   - After preprocessing, the compiler checks the C code for syntax and semantic correctness.
+   - It translates the code into assembly language.
+   - Possible error: missing semicolon, undeclared variable, invalid data type → compile-time error.
+
+3. ASSEMBLY
+   - The assembler converts the assembly code into machine code, generating an object file (.o).
+   - Possible error: corrupted assembly output or incompatible instruction (rare in normal coding).
+
+4. LINKING
+   - The linker combines your object file(s) with library object files (example: code for printf).
+   - Produces the final executable program.
+   - Possible error: calling a function that has no definition available → “undefined reference” link-time error.
+
+5. LOADING
+   - The Operating System loads the executable into memory and begins execution at main().
+   - Possible error: permissions or corrupted executable preventing the loader from starting the program.
+
+
