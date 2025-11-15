@@ -1,0 +1,26 @@
+QUESTION 6 — IDENTIFIER NAMING ERRORS
+
+Original declarations:
+    int 1value = 10;
+    float avg-rate = 12.5;
+    char Class = 'A';
+
+According to identifier naming rules taught in lecture:
+- Identifiers must begin with a letter or underscore (not a digit).
+- Identifiers may contain letters, digits, and underscores only (no operators like - ).
+- Identifiers are case-sensitive, but should not resemble keywords.
+
+Corrections:
+
+1. int 1value = 10;
+   Error: cannot start an identifier with a digit.
+   Corrected: int value1 = 10;
+
+2. float avg-rate = 12.5;
+   Error: minus sign is not allowed inside an identifier.
+   Corrected: float avg_rate = 12.5f;
+
+3. char Class = 'A';
+   Error: allowed, but not recommended since identifiers should follow simple lowercase style.
+   Corrected: char class_grade = 'A';
+
