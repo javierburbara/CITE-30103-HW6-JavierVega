@@ -1,0 +1,14 @@
+QUESTION 12 — OPERATOR PRECEDENCE ERROR
+
+res = a + b << 1;
+
+Shift operator << has higher precedence than addition.
+Expression becomes:
+res = a + (b << 1);
+
+b << 1 = 6
+a + 6 = 11
+
+Correct version:
+res = (a + b) << 1;
+

@@ -1,0 +1,22 @@
+TION 8 — GLOBAL VS LOCAL VARIABLES
+
+In the program:
+
+- A variable declared OUTSIDE any function is a GLOBAL VARIABLE.
+  • It has global scope.
+  • It can be accessed by all functions in the file.
+  • It exists for the entire duration of program execution.
+
+- A variable declared INSIDE a function is a LOCAL VARIABLE.
+  • It has local scope.
+  • It can only be used within that function.
+  • It is created when the function begins and destroyed when the function ends.
+
+In this program:
+- global_var is a global variable.
+- local_var is a local variable inside main().
+
+Therefore:
+• Statements inside main() can use only the local variable.
+• Other functions can access the global variable unless it is shadowed by a local variable with the same name.
+
