@@ -1,0 +1,16 @@
+TION 3 — EFFECT OF REMOVING #include <stdio.h>
+
+If #include <stdio.h> is removed from a program that uses printf(), the following occurs:
+
+1. The compiler no longer knows the function prototype for printf().
+   - This often results in a warning such as:
+       “implicit declaration of function ‘printf’”
+   - Because printf is not declared before use.
+
+2. During linking, the linker may fail to resolve the reference to printf().
+   - This can cause an error:
+       “undefined reference to `printf`”
+   - because the linker cannot properly match the function call to the standard I/O library.
+
+Therefore, the stage that fails is mainly the LINKING stage, although the compiler may show warnings before that.
+
